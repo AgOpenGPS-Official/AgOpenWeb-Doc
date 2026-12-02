@@ -19,6 +19,9 @@ AgOpenWeb runs on any of these:
 Every download carries what it needs. There is no .NET or other framework to
 install first.
 
+Which tablets users have run it on, and how they did, is on
+[Tablets people have tried](/software/tablets-people-have-tried/).
+
 ## A screen of at least 10 inches, in landscape
 
 The screen is made for a **10-inch tablet held in landscape**, 1280 × 800 or
