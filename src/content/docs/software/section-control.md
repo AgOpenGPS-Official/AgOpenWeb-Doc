@@ -36,6 +36,8 @@ Two buttons on the right bar set every section at once:
 | Auto sections   | Every section to **Auto** | Every section off |
 | Manual sections | Every section **On**      | Every section off |
 
+![On the right bar: Manual sections above, Auto sections below](./img/section-buttons.png)
+
 Below the map there is one button for each section (or each zone, with
 [zones](/software/setup/tool/#zones)). Tap one to step it through **Off**,
 **Auto** and **On**. Use it to keep one section shut, or open, whatever
@@ -101,6 +103,8 @@ A section counts as in the headland only when **both its ends** are in it.
 Where a pass meets the headland line at an angle, the section stays on until
 its last end crosses the line, so nothing inside the line is missed. The rest
 of the section lands in the headland, which the headland laps work anyway.
+
+![In the headland: the paint stops at the yellow headland line, and the four sections are grey, in Auto and off. The red line is the field's boundary](./img/sections-headland.png)
 
 ## Timing and the painted map
 
