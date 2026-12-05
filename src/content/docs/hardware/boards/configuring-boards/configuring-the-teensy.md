@@ -199,8 +199,9 @@ It's likely saying something like this:
 
 ![image](../../img/arduino-serial-monitor.png)
 
-And congratulations - your Teensy is now running the AgIO code! You can put it
-back in either the Panda board, or your all-in-one board now!
+And congratulations - your Teensy is now running the AgOpenGPS firmware, which
+AgOpenWeb uses too! You can put it back in either the Panda board, or your
+all-in-one board now!
 
 (Sorry tho, that's possibly your software developing days over)
 
