@@ -4,6 +4,13 @@ sidebar:
   order: 6
 ---
 
+:::note[Written for AgOpenGPS]
+This page comes from the AgOpenGPS documentation. AgOpenGPS needs Windows;
+AgOpenWeb also runs on Android, macOS and Linux. See
+[What you need](/software/what-you-need/) and
+[Tablets people have tried](/software/tablets-people-have-tried/).
+:::
+
 ## Overview
 
 In order to run the AgOpenGPS software, you will require a Windows tablet that

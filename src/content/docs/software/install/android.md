@@ -34,6 +34,8 @@ it:
 
 A tablet reaches the modules through a USB Ethernet adapter, not over Wi-Fi:
 see [What you need](/software/what-you-need/#an-ethernet-cable-to-the-modules).
+Which adapters worked on which tablets is on
+[Tablets people have tried](/software/tablets-people-have-tried/).
 
 ## Updating
 
