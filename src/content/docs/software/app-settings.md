@@ -33,6 +33,26 @@ Tap a language and every screen changes to it at once. Volunteers translate
 AgOpenWeb, so a language may not be complete yet: a text not translated shows
 in English.
 
+Some texts are not translated in any language yet: many of the messages
+AgOpenWeb writes itself, such as why AutoSteer went off or why no U-turn was
+made, and the unit symbols (cm, km/h, ha).
+
+### Help translate
+
+Anyone can help, with no code. The translations are made on
+[Weblate](https://hosted.weblate.org/projects/agopengps/agopenweb/): make an
+account, choose your language, and translate the texts or check other
+people's. Weblate sends them to AgOpenWeb, and they come with the next version.
+
+- **Keep it about as short as the English.** The screens do not grow for a
+  longer word, so a button or a label must fit in the same space. Weblate shows
+  the most characters each label can take, and warns when a translation is
+  longer.
+- **Say what the control does**, in the words your language uses for it, not a
+  word-for-word copy of the English.
+- **Ask on the text itself.** If the English is not clear, leave a comment on
+  that text in Weblate.
+
 ## Reset All Settings
 
 Puts the app's own settings back as they were at the first start: the
