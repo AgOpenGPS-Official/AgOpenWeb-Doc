@@ -93,7 +93,9 @@ on. From the top:
    worked and by the boundary.
 4. **U-Turn.** Make the turns at the end of each pass automatically. See
    [U-turns](/software/u-turns/).
-5. **AutoSteer.** Steer along the guidance line.
+5. **AutoSteer.** Steer along the guidance line. Grey when there is no line
+   to steer to. See
+   [AutoSteer will not engage, or goes off](/software/autosteer-off/).
 
 On an observer's screen these are locked.
 
