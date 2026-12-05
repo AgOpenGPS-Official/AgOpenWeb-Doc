@@ -134,8 +134,10 @@ AutoSteer. The wizard sets all of these.
 
 ### Speed limits
 
-- **Min steer speed** and **Max steer speed**: AutoSteer works only between
-  these.
+- **Min steer speed** and **Max steer speed**: AutoSteer goes off at once
+  above the maximum, and after 8 seconds below the minimum, so that you can
+  switch it on standing still and pull away. A limit of 0 is not used. See
+  [AutoSteer will not engage, or goes off](/software/autosteer-off/#speed).
 - **Manual turns** and **Manual turns speed**: with **Manual turns** on, the
   U-turn and next-pass arrows on the map, and **< Pass** and **Pass >** in the
   guidance line menu, do nothing above this speed (12 km/h to start with). A
