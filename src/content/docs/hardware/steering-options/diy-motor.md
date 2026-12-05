@@ -83,9 +83,10 @@ There's a useful MF 76-77 mount here: https://www.thingiverse.com/thing:5427025
 
 Use at least 0.75mm2 wires. You'll have a hard time putting a 1.5mm2 into the
 Ampseal connector. So likely 1mm2 is good enough. Which wire goes where?! You
-can invert the direction from AgOpenGPS so don't worry about it. V4 board can
-easily handle the 12V motors without extra traces. Use Pin18 on the ampseal as
-that's a direct connection to cytron. Add a 10A fuse before it.
+can invert the direction in AgOpenWeb (**Invert motor**, on the [AutoSteer
+Hardware tab](/software/setup/autosteer/#hardware)), so don't worry about it. V4
+board can easily handle the 12V motors without extra traces. Use Pin18 on the
+ampseal as that's a direct connection to cytron. Add a 10A fuse before it.
 
 ## Freewheeling mods
 
