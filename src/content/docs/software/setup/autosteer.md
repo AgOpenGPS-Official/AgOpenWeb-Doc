@@ -64,6 +64,8 @@ method on the **Algorithm** tab.
 
 ### Steering sensor
 
+![The Steering sensor tab](../img/autosteer-sensor.png)
+
 | Setting           | What it does                                                                                |
 | ----------------- | ------------------------------------------------------------------------------------------- |
 | WAS Offset        | The sensor reading that means straight ahead. **Zero WAS** sets it with the wheels straight |
@@ -73,6 +75,8 @@ method on the **Algorithm** tab.
 
 ### Deadzone and timing
 
+![The Deadzone and timing tab](../img/autosteer-timing.png)
+
 | Setting                 | What it does                                                        |
 | ----------------------- | ------------------------------------------------------------------- |
 | Deadzone Heading        | A heading error smaller than this is left alone, so the wheel rests |
@@ -81,6 +85,8 @@ method on the **Algorithm** tab.
 | Acquire Factor          | How it aims while still coming onto the line                        |
 
 ### Gain and PWM
+
+![The Gain and PWM tab](../img/autosteer-gain.png)
 
 | Setting                   | What it does                                                  |
 | ------------------------- | ------------------------------------------------------------- |
@@ -118,12 +124,16 @@ on the one your tractor has and set the level at which it trips.
 
 ### Hardware
 
+![The Hardware tab](../img/autosteer-hardware.png)
+
 **Danfoss valve**, **Invert WAS**, **Invert motor**, **Invert relays**,
 **Motor driver**, **A/D converter**, **IMU axis**, and **Steer switch /
 button**: whether a switch or button wired to the steer module engages
 AutoSteer. The wizard sets all of these.
 
 ### Algorithm
+
+![The Algorithm tab](../img/autosteer-algorithm.png)
 
 - **Algorithm**: **Pure Pursuit** or **Stanley**. Pure Pursuit is the usual
   choice.
@@ -144,6 +154,8 @@ AutoSteer. The wizard sets all of these.
   message says so, such as _Too fast: slow down below 12 kph_.
 
 ### Display
+
+![The Display tab](../img/autosteer-display.png)
 
 - **Line Width**: how thick guidance lines are drawn.
 - **Nudge distance**: how far one tap of the nudge buttons moves the line.
