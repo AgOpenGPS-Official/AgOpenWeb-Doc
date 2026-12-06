@@ -104,12 +104,13 @@ configuration files to assist you. Choose the files according to your needs:
 - SingleAntenna -> use this when you have only 1 GPS receiver in your system
   (with or without the AIO board)
 - DualAntenna -> use these when you have 2 GPS receiver in your system. Don't
-  forget to OFFSET the GPS antenna in AgOpenGPS as 1 antenna is used for the
+  forget to OFFSET the GPS antenna in AgOpenWeb as 1 antenna is used for the
   position and the other is for the heading/roll to act like the IMU in single
   antenna config. Make sure you don't mix up the antennas when installing them
   on the board. 1.32 firmware has some issues. Roll is not stable it can only do
   8Hz so we recommend using 1.13 for Dual. And don't forget to configure the
-  offset for your antenna in AgOpenGPS!
+  offset for your antenna in AgOpenWeb: **Antenna offset** on the
+  [Vehicle page](/software/setup/vehicle/#antenna).
 - RadioBaseStation -> use this for the RTK base station
 
 ### Configuration details

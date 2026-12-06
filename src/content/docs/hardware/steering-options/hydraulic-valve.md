@@ -98,10 +98,11 @@ The PCB jumpers must be configured as Remote.
 
 ![image](./img/count-check-valve-jumper.png)
 
-AgOpenGPS must be configured as "Turn sensor" with value as "1". (it only clicks
-once)
+In AgOpenWeb, switch on **Turn Sensor** and set it to **1** (it only clicks
+once). It is on the Turn Sensors tab of the AutoSteer settings: see
+[Turn sensors](/software/setup/autosteer/#turn-sensors).
 
-![image](./img/agopengps-turn-sensor.png)
+![The AutoSteer settings with Turn Sensor on, set to 1](./img/agopenweb-turn-sensor.png)
 
 ### Pressure type
 
@@ -115,8 +116,8 @@ Ratiometric NPT1/4 AMPSuperseal 1.5 17-4PH Stainless Steel Cell
 
 The PCB jumpers must be configured as Pressure.
 
-AgOpenGPS must be configured as Pressure with value accordingly.(~10% is
-equivalent as 0bar)
+In AgOpenWeb, switch on **Pressure Turn** on the same tab and set the level at
+which it trips. About 10 % is 0 bar.
 
 ![image](./img/amp-superseal-pinout.png)
 
@@ -126,7 +127,8 @@ pinout is:
 - pin2 -> GND
 - pin3 -> 5V
 
-[AgOpenGPS software configuration is explained in detail here](/software/)
+The AutoSteer settings are explained in
+[AutoSteer settings](/software/setup/autosteer/).
 
 ### Installation of LS valve
 
