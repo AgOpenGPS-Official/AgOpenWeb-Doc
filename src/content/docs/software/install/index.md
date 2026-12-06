@@ -31,7 +31,10 @@ mistakes.
 ## Where your data lives
 
 Fields, vehicle and tool profiles and settings are kept apart from the program,
-in `Documents/AgOpenWeb` (for the Linux daemon, `/home/agopenweb/AgOpenWeb/`).
-Replacing the program with a newer version leaves them alone.
+in `Documents/AgOpenWeb` (for the Linux daemon, `/home/agopenweb/AgOpenWeb/`,
+and on Android, `Android/data/com.agopenweb.android/files/AgOpenWeb`).
+Replacing the program with a newer version leaves them alone. To copy them
+somewhere safe, or to a new tablet, see
+[Back up, or move to another tablet](/software/install/back-up-and-move/).
 
 ### Guides

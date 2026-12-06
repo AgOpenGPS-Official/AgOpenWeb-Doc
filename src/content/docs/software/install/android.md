@@ -41,3 +41,7 @@ Which adapters worked on which tablets is on
 
 Download the new `.apk` and install it over the old one. Your fields, profiles
 and settings stay.
+
+Do not uninstall the old app first: Android deletes its folder, with your
+fields, when the app is uninstalled. See
+[Back up, or move to another tablet](/software/install/back-up-and-move/).
