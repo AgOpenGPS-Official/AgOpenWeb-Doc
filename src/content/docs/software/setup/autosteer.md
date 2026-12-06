@@ -144,6 +144,8 @@ AutoSteer. The wizard sets all of these.
 
 ### Speed limits
 
+![The Speed limits tab](../img/autosteer-speed.png)
+
 - **Min steer speed** and **Max steer speed**: AutoSteer goes off at once
   above the maximum, and after 8 seconds below the minimum, so that you can
   switch it on standing still and pull away. A limit of 0 is not used. See
