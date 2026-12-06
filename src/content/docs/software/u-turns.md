@@ -28,6 +28,12 @@ AgOpenWeb draws a **turn line** inside the boundary, as far in as the
 **Distance from boundary** setting says. A pass ends where it crosses the turn
 line, and the turn is kept inside it.
 
+A pass that crosses the turn line but stays inside the boundary, and comes back
+inside the turn line after it, is not ended there. That happens past a point of
+the fence with more field beyond it. The pass is driven on through that stretch
+and turns at its real end. A hard boundary adds one check: see
+[Soft and hard boundaries](#soft-and-hard-boundaries).
+
 The headland plays no part in the turn. It is for the sections, the hydraulic
 lift and the drawing. If the headland is narrower than the turn is deep, the
 turn starts before the headland line, with the sections still working. Widen
@@ -79,7 +85,9 @@ When the next pass is more than twice the turn radius away, for a wide
 spreader or with passes skipped, the turn goes out of the pass in a quarter
 circle, runs along the turn line, and comes into the next pass in a quarter
 circle. This keeps the distance from the boundary on a headland that is not
-square to the passes.
+square to the passes. Where the turn line has a corner sharper than the turn
+radius, such as a point of the field, the turn rounds it off to the radius, so
+that the tractor can follow it.
 
 ## Manual U-turns
 
@@ -145,8 +153,14 @@ AgOpenGPS. A wide tool can swing out past it.
 **tool** at least **Distance from boundary** away from the boundary. AgOpenWeb
 follows each corner of the tool through the turn, using its width and its
 **Implement length** from the [Tool page](/software/setup/tool/#hitch). If a
-corner would come nearer than that, the turn is moved further into the field
-and built again. If no turn fits, none is made, and you take over.
+corner would come nearer than that, the turn is moved further into the field,
+or further back along the pass when a fence runs beside it, and built again.
+If no turn fits, none is made, and you take over.
+
+Beside a hard boundary, a stretch of a pass outside the turn line, as above, is
+driven only where the whole machine fits inside the boundary: both ends of the
+tool, and the tractor's wheels. Where it does not, the pass ends there, and the
+U-turn is made before it.
 
 A manual U-turn cannot be moved in, because it starts at the tractor. If the
 tool would swing past a hard boundary, the turn is refused.

@@ -164,8 +164,13 @@ Open **Field Tools**, **Field Builder**, then the **Headland** tab, and tap
      sides have one.
 
 To change one, choose it in the list: **Offset** changes its width, **✎ Edit**
-moves its ends on the map, and **Rename**, **Delete** and **Delete All** do what
-they say.
+moves its ends on the map, and **Rename** and **Delete** do what they say.
+**Delete All** leaves the field with no headland.
+
+**Undo** takes back the last change to the list: an add, an offset, an edit, a
+rename, a delete or **Delete All**. It goes back up to 20 changes, and is grey
+when there is nothing to take back. Closing the field, or changing its outer
+boundary, forgets them.
 
 On the map, the field's boundary is orange-red, and the inside edge of the
 headland and the obstacles are yellow. When the tractor is out of the field,
