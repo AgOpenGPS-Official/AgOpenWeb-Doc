@@ -17,7 +17,7 @@ making any purchases.
 
 1. Which 'level' of autosteer setup you want (Lightbar, Standard Autosteer,
    Autosteer with rate/section control). See the
-   ['Levels of AgOpenGPS' comparison table](/getting-started/) for a brief
+   ['Levels of AgOpenWeb' comparison table](/getting-started/) for a brief
    explaination of options. For beginners, Standard Autosteer is a good place to
    start.
 2. Which type of steering actuator you require (e.g., Keya motor, DIY motor,
@@ -31,13 +31,14 @@ making any purchases.
 
 ## Core Lightbar guidance hardware
 
-- A windows tablet
+- A tablet or PC to run AgOpenWeb (see [What you need](/software/what-you-need/))
 - at least one or two Ardusimple ZED-F9P GPS modules, plus antenna(s) and
   connection cable
 
-If all you want to do is use AOG as a light bar (where it indicates where you
-should steer), you can likely stop there, plug a single F9P into your tablet and
-you're away.
+If all you want to do is use AgOpenWeb as a light bar (where it indicates where
+you should steer), you can likely stop there. A single F9P plugged into the
+tablet by USB needs a small bridge program: see
+[A receiver on USB](/software/connect/gps-receivers/#a-receiver-on-usb).
 
 ## Standard Autosteer hardware
 

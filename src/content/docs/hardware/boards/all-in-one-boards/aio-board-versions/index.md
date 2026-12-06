@@ -40,9 +40,11 @@ place the order, and that'll take you to a page that looks like this:
 **Caution: notice that the blank page is offering a 2-layer board, but on
 uploading the gerber file, it should detect is as 4-layer!**
 
-These files are located in AgOpenGPS/Support/TeensyModules/Board and pick either
-your Micro or Std design. Inside each folder we will find three files that we
-are going to use, the ZIP file is your Gerber file, so pick that first:
+These files are in the
+[Boards repository](https://github.com/AgOpenGPS-Official/Boards/tree/main/TeensyModules),
+under `TeensyModules`: pick either your Micro or Std design, then `PCB Build`
+and the board version. Inside its `files for JLCPCB order` folder we will find
+three files that we are going to use, the ZIP file is your Gerber file, so pick that first:
 
 ![image](./img/upload-gerber.png)
 

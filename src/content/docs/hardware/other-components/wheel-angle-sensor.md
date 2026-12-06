@@ -6,10 +6,10 @@ sidebar:
 
 ## Overview
 
-It's the job of the wheel angle sensor to tell AOG which direction the wheels
+It's the job of the wheel angle sensor to tell AgOpenWeb which direction the wheels
 are pointing. If you already have one on your machine, you might find you can
 use it instead. Check out the Discourse forum for more on that. If you can't use
-it, or there isn't one, you can use one of these to provide the info to AOG.
+it, or there isn't one, you can use one of these to provide the info to AgOpenWeb.
 Having wheel direction information (no matter how it's provided) is critical,
 you can't skip this.
 
