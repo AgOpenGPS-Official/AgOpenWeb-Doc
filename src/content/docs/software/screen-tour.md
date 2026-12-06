@@ -44,14 +44,60 @@ From left to right:
    GPS, IMU, AutoSteer and Machine.
 3. **Speed**, in km/h or mph.
 4. **Heading**, in degrees.
-5. **Pause** (❚❚). The blue line of text to its right changes every few
-   seconds between the field name, the work done, and the guidance line. Pause
-   holds it on the one showing.
+5. **Pause** (❚❚). The blue line of text after the GPS quality changes every
+   5 seconds between three things: the field and the job; the work done
+   (**Done**, **Left** and **Rate**); and the guidance line with its two
+   headings. Pause holds it on the one showing. Tap the line for the
+   [field data card](#field-data-card).
 6. **GPS quality**, such as _RTK Fixed_, with the age of the corrections in
-   seconds. Tap it for the GPS details.
+   seconds, and how many positions arrive each second, such as _10 Hz_. The
+   Hz turns red when the positions come in gaps or bursts. It is not shown with
+   the simulator. Tap the GPS quality
+   for the [GPS details](#gps-details).
 7. **Fullscreen**, at the far right. Hides the browser's own bars.
 
 ![The Modules popup](./img/modules-popup.png)
+
+### Field data card
+
+With a field open, tap the blue line in the status bar. Tap anywhere else to
+close the card.
+
+![The field data card, partway through a job](./img/field-data-card.png)
+
+| Row              | What it shows                                                                                        |
+| ---------------- | ---------------------------------------------------------------------------------------------------- |
+| Total            | The area of the field inside its boundary, less the obstacles                                        |
+| Worked           | The area worked in this job. Ground covered twice counts twice                                       |
+| Remaining        | **Total** less **Worked**, and how much that is of the field                                         |
+| Time left        | Hours and minutes to work **Remaining** at your speed now. Shows ∞ below 2 km/h                      |
+| Overlap          | How much of **Worked** was ground already covered                                                    |
+| Actual           | The ground covered at least once                                                                     |
+| Actual remaining | **Total** less **Actual**: the ground not worked yet                                                 |
+| Rate             | Hectares (or acres) an hour at your speed now, with the full width of the tool                       |
+| Trip area        | The area worked since you last tapped **Reset trip**. A job you open starts with its own worked area |
+| Trip distance    | The distance driven since you last tapped **Reset trip**. Starts at 0 when you open a field          |
+
+**Total**, **Remaining**, **Time left** and **Actual remaining** need a
+boundary: without one they are not shown. **Remaining** and **Time left**
+count overlap as work done, so **Actual remaining** is the truer figure of what
+is left. **Delete Applied Area** zeroes the trip too.
+
+### GPS details
+
+Tap the GPS quality in the status bar:
+
+- **Latitude** and **longitude** of the antenna, at the top.
+- **Elev**: the height above sea level the receiver reports.
+- **# Sats** and **HDOP**: how many satellites are in use, and how well they
+  are spread across the sky (lower is better).
+- **Fix** and **Age**: the fix quality and the age of the corrections.
+- **Sentence**: the kind of GPS message arriving, such as `$PANDA`. With
+  **Dual GPS** on, it adds _(no dual heading)_ in red when the messages carry
+  no heading from the two antennas.
+- **Heading** and **IMU Roll**.
+- **FPS**: how many times a second the screen draws the map. See
+  [Tablets people have tried](/software/tablets-people-have-tried/).
 
 ## Setup bar (left)
 
