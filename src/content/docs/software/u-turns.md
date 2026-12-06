@@ -48,6 +48,8 @@ indicator at the upper right of the map shows what comes next:
   will go, and the distance is how far ahead it starts.
 - **Orange**, with no distance: no turn is planned at this end of the pass.
 
+![A planned U-turn: the green indicator at the upper right says it starts in 36 m, and the turn is drawn ahead of the tractor. The yellow arrows at the upper left start a turn by hand](./img/uturn-planned.png)
+
 **Tap the arrow** to turn the other way. The first turn on a new line goes
 towards the part of the field still to be worked, so you rarely need to.
 
@@ -146,6 +148,8 @@ Tools**, then **Boundary**. The list shows each boundary with a **Hard**
 column. Tap it on the outer boundary's row to switch between **Soft** and
 **Hard**.
 
+![The boundary list: the outer boundary is soft, the obstacle is hard](./img/boundary-menu.png)
+
 **Soft**: the turn keeps the **tractor** inside the turn line, as in
 AgOpenGPS. A wide tool can swing out past it.
 
@@ -174,7 +178,12 @@ moves turns in that would have fitted, or refuses them.
 ## When no turn is made
 
 AgOpenWeb says why in a message near the bottom of the map, with a sound, and
-you take over at the end of the pass. The messages you will see most:
+you take over at the end of the pass. The indicator at the upper right turns
+orange.
+
+![No turn at this end: the indicator is orange, and the message says why](./img/uturn-none.png)
+
+The messages you will see most:
 
 | Message                                                                                           | What it means                                                                                                                           |
 | ------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
