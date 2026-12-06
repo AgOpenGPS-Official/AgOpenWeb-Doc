@@ -20,7 +20,7 @@ whichever profile is loaded, and every screen connected to it uses them.
 | Log Viewer         | What the app has been doing                                                      |
 | Hotkeys            | The keyboard shortcuts                                                           |
 | Simulator          | Shows or hides the simulator                                                     |
-| Help and About     | Links to the project, and the version you have                                   |
+| Help and About     | Links to this documentation and the project, and the version you have            |
 | Bug Report Dump    | A report of a problem for the maintainers                                        |
 
 The Log Viewer and the bug report are on
@@ -128,8 +128,9 @@ change. **Reset to Defaults** puts back the keys below.
 
 ## Help and About
 
-**Help** has links to the AgOpenWeb project on GitHub, its discussion forum,
-the releases page to look for a newer version, and tutorial videos on YouTube.
+**Help** has links to this documentation (**Documentation**), the AgOpenWeb
+project on GitHub, its discussion forum, the releases page to look for a newer
+version, and tutorial videos on YouTube.
 
 **About** shows the version you have and its build. Give both when you report a
 problem.
