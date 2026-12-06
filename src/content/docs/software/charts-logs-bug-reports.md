@@ -61,6 +61,9 @@ With NTRIP in use, it also holds what the correction connection did.
 
 Open the **File menu**, then **Bug Report Dump**.
 
+A question rather than a bug? **Open the AgOpenWeb Docs** at the top of the
+panel opens this site, which may already answer it.
+
 ### Make it at the moment
 
 If something goes wrong while you drive, keep this panel open and tap
