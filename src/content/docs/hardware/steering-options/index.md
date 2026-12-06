@@ -1,6 +1,6 @@
 ---
 title: 'Steering Options'
-description: 'Overview of all steering options available for AgOpenGPS. Helps determine which steering solution (CANBUS, hydraulic, Keya motor, DIY motor, etc.) is suitable for your tractor, with links to relevant hardware and guides.'
+description: 'Overview of all steering options available for AgOpenWeb, the same as for AgOpenGPS. Helps determine which steering solution (CANBUS, hydraulic, Keya motor, DIY motor, etc.) is suitable for your tractor, with links to relevant hardware and guides.'
 sidebar:
   order: 5
 childList: true
@@ -8,7 +8,8 @@ childList: true
 
 ## What are my options for steering the tractor???
 
-Here are the main steering options available for AgOpenGPS:
+Here are the main steering options available for AgOpenWeb (the same as for
+AgOpenGPS):
 
 1. [**CANBUS Steering**](/hardware/steering-options/canbus/) For tractors that
    are steer-ready and support CANBUS. Uses the tractor's built-in steering

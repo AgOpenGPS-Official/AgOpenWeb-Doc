@@ -39,7 +39,7 @@ information on the
 
 ### Single or Dual
 
-AgOpenGPS is configurable with one or two GNSS modules (and one or two antennas
+AgOpenWeb works with one or two GNSS modules (and one or two antennas
 respectively). Some users report high performance at low speeds with dual
 systems, but generally performance of a single antenna + IMU system is very
 good. For beginners it is likely best to start with single + IMU, test it, and

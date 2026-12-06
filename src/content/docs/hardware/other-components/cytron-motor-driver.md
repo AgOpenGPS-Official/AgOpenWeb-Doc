@@ -8,10 +8,10 @@ sidebar:
 ## Overview
 
 The **Cytron MD13S** is the motor driver of choice for most AgOpenGPS systems.
-It acts as the heavy‑duty link between AgOpenGPS’s brain (the Teensy and
-AgOpenGPS software) and the tractor’s steering hardware (e.g., a DIY steering
-motor). In practive, the Cytron converts tiny logic pulses from the Teensy into
-the amperage that actually turns your motor (or drives a hydraulic valve).
+It acts as the heavy‑duty link between the brain (the Teensy and AgOpenWeb)
+and the tractor’s steering hardware (e.g., a DIY steering motor). In practive,
+the Cytron converts tiny logic pulses from the Teensy into the amperage that
+actually turns your motor (or drives a hydraulic valve).
 
 Further details, including full technical specs can be found here:
 https://www.cytron.io/p-13amp-6v-30v-dc-motor-driver.
