@@ -5,7 +5,9 @@ sidebar:
   order: 1
 ---
 
-Machine boards are basically Arduino Nanos connected via ethernet or USB.
+Machine boards are basically Arduino Nanos. AgOpenWeb reads them over
+Ethernet only, so build the UDP version: it reads no USB or COM port (see
+[Serial/COM ports](/hardware/faq/serial-com-ports/)).
 
 You can find the UDP machine board here:
 https://github.com/AgOpenGPS-Official/Boards/tree/main/ArduinoModules/UDP/Machine_UDP_v5

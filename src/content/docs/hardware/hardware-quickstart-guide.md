@@ -50,7 +50,7 @@ Ontop of the Lightbar hardware listed above, you will need:
 - A Cytron to power your steering actuator (not required for the Keya motor
   steering option)
 - an IMU (if going for an F9P single-antenna system - not required for dual
-  antenna and ublox UM 982 systems)
+  antenna and Unicore UM982 systems)
 - A Teensy 4.1 to run as the 'brain' of your circuit board
 
 ## RTK correction signal hardware (optional)

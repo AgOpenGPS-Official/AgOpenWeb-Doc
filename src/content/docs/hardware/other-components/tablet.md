@@ -6,7 +6,8 @@ sidebar:
 
 ## Overview
 
-AgOpenWeb runs on a Windows tablet or PC, an Android tablet, a Mac or Linux.
+AgOpenWeb runs on a Windows tablet or PC, an Android tablet, a Mac with Apple silicon, or
+Linux.
 What each needs, and the screen size, is on
 [What you need](/software/what-you-need/). Which tablets users have run it on,
 and how they did, is on
