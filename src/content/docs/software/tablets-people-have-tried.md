@@ -109,7 +109,7 @@ the touch misses taps. Most cabs have only 12 V: say which charger worked.
 
 ## Windows tablets
 
-The Windows tablets on the AgOpenGPS [Windows Tablet](/hardware/other-components/tablet/)
+The Windows tablets on the [Tablet](/hardware/other-components/tablet/)
 page are a good place to start. Add one here once you have run AgOpenWeb on it.
 
 ### Microsoft Surface Pro 4

@@ -12,15 +12,15 @@ board and handles the fast, hardware‑level work:
 
 1. Reads your sensors – GNSS position, IMU tilt, and wheel‑angle signals come
    straight into its pins.
-2. Passes that data to the AgOpenGPS app on the cab tablet over Ethernet or USB.
+2. Passes that data to AgOpenWeb on the cab tablet over Ethernet.
 3. Receives the steer‑angle command the app calculates (for example, “turn 12 °
    left”).
 4. Sends a matching PWM or CAN signal to the Cytron driver or hydraulic valve so
    the steering motor moves the wheels.
 
 In short, Teensy 4.1 is the real‑time messenger that links your tractor’s
-sensors to the AgOpenGPS software and turns the software’s response into actual
-wheel movement.
+sensors to AgOpenWeb and turns the software’s response into actual wheel
+movement.
 
 ## Module Selection
 

@@ -125,9 +125,9 @@ Make sure that:
   after every time you start the tractor
 - Road lockout / hydraulic lockout switch is NOT active
 - If Quicsteer / SpeedSteer or similar is present: It works
-- Sometimes it also helps if you set Steer Enable in steer settings to NONE and
-  engage from the tablet. (We'll worry about the presence of the pyhsical button
-  later.)
+- Sometimes it also helps if you set **Steer switch / button** in the AutoSteer
+  settings (Hardware tab) to **None** and engage from the tablet. (We'll worry
+  about the presence of the pyhsical button later.)
 
 # Other links
 

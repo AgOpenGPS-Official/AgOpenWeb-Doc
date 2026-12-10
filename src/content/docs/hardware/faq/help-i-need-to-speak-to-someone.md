@@ -38,7 +38,7 @@ The right way
   and believe it to be correct. When I plug it in to 12V, the green light
   illuminates, but when I press the MA button on the Cytron, the motor doesn't
   turn the steering wheel, but my multimeter shows 12V out on the Cytron.
-  AgOpenGPS is detecting the board, but it won't steer the tractor. Here's a
+  AgOpenWeb shows the board green in Network IO, but it won't steer the tractor. Here's a
   photo of my board, can anyone advise?
 
 Remember, when asking for help, there's no such thing as "too much information".

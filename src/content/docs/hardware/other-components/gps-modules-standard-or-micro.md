@@ -39,7 +39,7 @@ information on the
 
 ### Single or Dual
 
-AgOpenGPS is configurable with one or two GNSS modules (and one or two antennas
+AgOpenWeb works with one or two GNSS modules (and one or two antennas
 respectively). Some users report high performance at low speeds with dual
 systems, but generally performance of a single antenna + IMU system is very
 good. For beginners it is likely best to start with single + IMU, test it, and
@@ -81,8 +81,9 @@ https://github.com/AgOpenGPS-Official/Boards/tree/main/Ublox%20F9P/BuckWheat%20M
 ## Unicore UM982
 
 The Unicore UM982 is a popular option for those that can't cheaply access
-Ardusimple modules, or those who are looking to try out a WAS-less/integrated
-IMU system
+Ardusimple modules, or those who want two antennas on one receiver board. It has no IMU: the
+Unicore UM981 is the one with a built-in INS (see
+[GPS receivers](/software/connect/gps-receivers/)).
 
 ### Model options
 

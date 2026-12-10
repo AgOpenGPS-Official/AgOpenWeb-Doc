@@ -1,55 +1,64 @@
 ---
-title: 'Windows Tablet'
+title: 'Tablet'
 sidebar:
   order: 6
 ---
 
-:::note[Written for AgOpenGPS]
-This page comes from the AgOpenGPS documentation. AgOpenGPS needs Windows;
-AgOpenWeb also runs on Android, macOS and Linux. See
-[What you need](/software/what-you-need/) and
-[Tablets people have tried](/software/tablets-people-have-tried/).
-:::
-
 ## Overview
 
-In order to run the AgOpenGPS software, you will require a Windows tablet that
-can run the software, and easily be used by you to interact with the software.
+AgOpenWeb runs on a Windows tablet or PC, an Android tablet, a Mac with Apple silicon, or
+Linux.
+What each needs, and the screen size, is on
+[What you need](/software/what-you-need/). Which tablets users have run it on,
+and how they did, is on
+[Tablets people have tried](/software/tablets-people-have-tried/). This page is
+about the tablet as a piece of kit in the cab.
 
 ## Model Selection
 
 You want a tablet that's rugged and has a screen that won't be impaired in
-direct sunlight. The **Panasonic Toughpad** range can be bought very cheaply,
-refurbished, on ebay. Above 400 nits is a good experience.
+direct sunlight. Above 400 nits is a good experience.
 
-Look for one with at least 8gb memory, preferably an SSD hard drive and if you
-can find one with built-in ethernet all the better (otherwise you'll need a USB
-dongle to connect it to the AOG board). Ideally, an HD screen (1920x1080) would
-be good, but the standard 1366x768 is still OK for AOG.
+The screen is made for a 10-inch tablet held in landscape, 1280 × 800 or
+larger. A mid-range processor and graphics and 4 GB of memory are enough: see
+[Processor and graphics](/software/tablets-people-have-tried/#processor-and-graphics).
 
-Make sure it has wifi for tethering to your phone, or USB for a hard-tether if
-not (preferably not of course).
+The modules need an Ethernet cable, so a tablet with built-in Ethernet is all
+the better; otherwise you'll need a USB Ethernet adapter. See
+[Ethernet](/software/tablets-people-have-tried/#ethernet) for what to check.
 
-**MOST IMPORTANTLY - it must be a WINDOWS tablet. Android will NOT work.** The
-version of Windows isn't important, 10 or 11 will be fine. A tablet that uses
-the ARM processors is also not suitable - Intel or AMD only I'm afraid.
+Make sure it has Wi-Fi for tethering to your phone (for RTK corrections), or USB
+for a hard tether if not.
 
 Make sure you get a charger, and you may need to go looking for a 12V charger as
 well of course (unless your machine has a 110/240V inverter?). If you find the
 right seller, you can even claim the VAT back.
 
-## Models of note:
+## Windows tablets
 
-- Panasonic Toughpad CF-D1 (1280x720 - on the limit for screen size)
+The **Panasonic Toughpad** range can be bought very cheaply, refurbished, on
+eBay. AgOpenWeb needs 64-bit Windows 10 or 11, and the Windows download is for
+Intel or AMD processors.
+
+### Models of note:
+
+- Panasonic Toughpad CF-D1 (1280x720 - below the 1280 × 800 the screen is made
+  for)
 - Panasonic Toughpad FZ-G1 (1920x1200)
   ([power barrel - wire direct to 12v to save on charger](https://uk.farnell.com/multicomp-pro/ppw00029/power-cord-2-5mm-dc-plug-0-5m/dp/2494896?CMP=e-email-sys-orderack-GLB))
 - Panasonic Toughbook FZ-G2 (1920x1080, well spec'd usually)
-- Panasonic Toughpad FZ-M1 (7" screen, a little small)
+- Panasonic Toughpad FZ-M1 (7" screen - too small for AgOpenWeb)
 - Dell 5290
 
-## Models to stay away from
+### Models to stay away from
 
-- Panasonic FZ-A1 (android, no use!)
+- Panasonic FZ-A1 (Android 4: AgOpenWeb needs Android 6.0 or newer)
+
+## Android tablets
+
+AgOpenWeb needs Android 6.0 or newer. Many Android tablets have no setting for a
+fixed address on a USB Ethernet adapter, so check
+[Ethernet](/software/tablets-people-have-tried/#ethernet) before you buy.
 
 ## Charger for the tablet:
 

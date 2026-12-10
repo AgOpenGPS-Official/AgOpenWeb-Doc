@@ -32,7 +32,9 @@ AgIO: the network, the modules and the RTK corrections are handled inside
 AgOpenWeb. See [What is AgOpenWeb?](/software/what-is-agopenweb/).
 
 Many pages in the [Hardware](/hardware/) section still come from AgOpenGPS.
-Where they name AgOpenGPS or AgIO, read AgOpenWeb.
+Where they name AgOpenGPS or AgIO, read AgOpenWeb, with one exception:
+AgOpenWeb reads no USB or COM port. Every board and GPS receiver reaches it
+over the network: see [Serial/COM ports](/hardware/faq/serial-com-ports/).
 
 ## Levels of AgOpenWeb 🛠️
 
