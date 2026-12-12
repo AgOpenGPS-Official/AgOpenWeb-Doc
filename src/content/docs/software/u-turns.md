@@ -181,6 +181,10 @@ AgOpenWeb says why in a message near the bottom of the map, with a sound, and
 you take over at the end of the pass. The indicator at the upper right turns
 orange.
 
+Not every field can be worked with automatic turns. Which shapes are hard, and
+how often to expect a turn by hand: see
+[U-turns: the limits](/software/u-turns-limits/).
+
 ![No turn at this end: the indicator is orange, and the message says why](./img/uturn-none.png)
 
 The messages you will see most:
