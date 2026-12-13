@@ -17,7 +17,8 @@ How the turns work and their settings: see [U-turns](/software/u-turns/).
 ## In short
 
 - A turn is made only where a turn of your radius fits inside the turn line
-  and the next pass has 20 m of room to land on.
+  and the next pass has room to land on: the **Extension** setting, 20 m as
+  installed.
 - Where it does not fit, **no turn is made, and AgOpenWeb tells you why**
   before you reach the end of the pass. You turn by hand, pick up the next
   pass with AutoSteer, and the automatic turns carry on from there.
@@ -39,7 +40,7 @@ the other.
 
 | The field has                             | Why the turn is refused                                                                                                                         |
 | ----------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| Short passes: a corner, a point, a sliver | The next pass has less than 20 m inside the turn line at this end, so AutoSteer cannot settle on it                                             |
+| Short passes: a corner, a point, a sliver | The next pass is shorter inside the turn line at this end than the **Extension**, so AutoSteer cannot settle on it                              |
 | A neck                                    | The passes through it are cut into two stretches. Getting from one part of the field to the other takes a long turn through the neck, or none   |
 | A bay off a side or an end                | The passes in the bay end inside the field. The turn out of the bay has to go round a corner of the boundary                                    |
 | An obstacle near the boundary             | The gap between them may be narrower than the turn, and a pass that ends at the obstacle may have no room to turn there                         |
@@ -95,21 +96,26 @@ wheel slip, no slope and no implement swinging wide. On real ground a turn
 that fits on the screen can still be one you would rather make yourself.
 
 **They are the planner's figures.** They were counted with the turn planner
-that is being built into AgOpenWeb. The turns in the builds before it follow
-the same rules for the turn line and for the room on the next pass, but have
-not been counted this way.
+that makes the U-turns in AgOpenWeb, over all the fields in one run, not in
+the app on a tractor.
 :::
 
 ## What you can do
 
-**Settings.** Each of these gives the turn more room. All three are on the
-[U-Turn tab](/software/u-turns/#the-u-turn-settings).
+**Settings.** Each of these gives the turn more room. Radius, Distance from
+boundary and Extension are on the
+[U-Turn tab](/software/u-turns/#the-u-turn-settings); hard or soft is set on
+the boundary.
 
 - **Radius**: use the smallest radius your tractor and tool follow well. A
   smaller turn fits in less room.
 - **Distance from boundary**: every metre here is a metre less for the turn
   and for the next pass to land on. Enter the gap you need and no more. On a
   hard boundary the tool's overhang is already counted.
+- **Extension**: the straight run the next pass must have for the turn to
+  land on it. Shorter lets turns land on short passes in corners and points.
+  Keep it long enough for your tractor and tool to come straight on the pass
+  at working speed.
 - **Hard boundary**: mark a boundary hard only where the tool must stay off
   it, such as a fence or a ditch. Where the tool may swing over the edge,
   leave it soft.
@@ -144,6 +150,14 @@ not been counted this way.
 - **It will not choose which parts of a field are worth working.** It sees one
   boundary and the passes inside it. A sliver counts the same as the main part
   of the field until you leave it out.
+- **It will not always hand back before the worked ground.** A turn ends where
+  it lands on the next pass. Where the boundary meets the passes at a slant or
+  steps in, the turn has to leave its pass early and land further along the
+  next one, which can be inside the worked ground. The tool is then still
+  coming onto its line for the first few metres of the pass, and those metres
+  may show a small gap or overlap against the pass beside them. A tool set to
+  one side or trailed shows it most. In our test drives this was one or two
+  turns in a field.
 - **It will not stop the tractor.** Not at a refused turn, and not at an
   obstacle.
 
@@ -159,6 +173,9 @@ Report it as a fault when:
 - a turn is refused on an end where there is plainly room: long passes, square
   to the boundary, nothing in the way;
 - the automatic turns do not carry on after a turn by hand.
+
+A small gap or overlap in the first metres of a pass, at a slanted or stepped
+end, is the limit described above and not a fault.
 
 Use **Bug Report Dump** in the File menu just after it happens, and say which
 end of which pass. See
