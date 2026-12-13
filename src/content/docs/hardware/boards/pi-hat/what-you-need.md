@@ -43,6 +43,6 @@ TM171 on a USB port.
 
 :::note
 The Pi's J2 holes carry the signals the HAT uses to turn the Pi on and off and
-to restart it if it hangs. Without the header there, the Pi will not shut down
-with the key.
+to restart it if it hangs. Without the header there, the key will not start the Pi.
+How to fit it: [Key power](/hardware/boards/pi-hat/key-power/).
 :::

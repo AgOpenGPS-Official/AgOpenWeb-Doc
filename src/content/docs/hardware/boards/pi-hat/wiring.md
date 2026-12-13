@@ -26,6 +26,11 @@ the receiver off.
 - Take the key wire from **IGN or RUN, not ACC**: ACC drops out while the engine
   cranks.
 - **With nothing on J3 pin 21, the Pi never starts.**
+- **Connect J3 pin 1 too.** Without it the HAT reads the battery as flat and
+  cuts the power about 10 seconds after the key goes off, before the Pi has
+  finished shutting down.
+- The Pi's J2 header must be fitted for the key to work: see
+  [Key power](/hardware/boards/pi-hat/key-power/).
 - If the battery falls below 11.5 V with the key off and the Pi has not shut
   down, the HAT turns it off to save the battery.
 

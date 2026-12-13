@@ -2,7 +2,7 @@
 title: 'Software'
 description: Install, set up and update the software on an AOW HAT's Raspberry Pi.
 sidebar:
-  order: 3
+  order: 4
 ---
 
 The Pi runs two programs, installed together:
@@ -17,19 +17,8 @@ The Pi runs two programs, installed together:
    SD card. In its settings, set a user, your Wi-Fi network and turn SSH on.
 2. Start the Pi with the HAT fitted and log in over SSH.
 3. Set the Pi to turn its power off when it shuts down, so the HAT can switch
-   off the receiver:
-
-   ```bash
-   sudo rpi-eeprom-config --edit
-   ```
-
-   Add these two lines, save, and close the editor:
-
-   ```
-   POWER_OFF_ON_HALT=1
-   WAKE_ON_GPIO=0
-   ```
-
+   off the receiver: see
+   [Key power](/hardware/boards/pi-hat/key-power/#2-set-the-pi-to-power-off-when-it-shuts-down).
 4. Optional, for steering that reacts on time even when the Pi is busy: install
    the real-time kernel. The HAT's installer selects it.
 
@@ -48,6 +37,9 @@ The Pi runs two programs, installed together:
    sudo ./install.sh --hat
    sudo reboot
    ```
+
+6. Check that the key starts and stops the Pi: see the test on
+   [Key power](/hardware/boards/pi-hat/key-power/#3-test-it).
 
 The release carries AgOpenWeb too, so this installs both. The first install
 names the Pi **`agopenweb`** on the network.
