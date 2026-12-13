@@ -1,6 +1,6 @@
 ---
 title: 'Boards - Configuration'
 sidebar:
-  order: 2
+  order: 3
 childList: true
 ---

@@ -1,6 +1,6 @@
 ---
 title: 'Boards - Others'
 sidebar:
-  order: 3
+  order: 4
 childList: true
 ---
