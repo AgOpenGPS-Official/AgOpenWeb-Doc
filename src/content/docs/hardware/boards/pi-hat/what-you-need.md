@@ -12,9 +12,10 @@ A **Raspberry Pi 4 Model B**. 2 GB of memory is enough.
 A Raspberry Pi **5 does not work**: its pins are wired differently inside, and
 the HAT's software cannot reach them.
 
-The HAT also fits Raspberry Pi's **CM4 IO Board** with a Compute Module 4. That
-needs the board's other layout, and the power wiring is different (see
-[Wiring](/hardware/boards/pi-hat/wiring/)).
+The same HAT also fits Raspberry Pi's **CM4 IO Board** with a Compute Module 4.
+Its J2 does not line up there, so three short wires take its place (see
+[Key power](/hardware/boards/pi-hat/key-power/)), and the power wiring is
+different (see [Wiring](/hardware/boards/pi-hat/wiring/)).
 
 ## The receiver
 
