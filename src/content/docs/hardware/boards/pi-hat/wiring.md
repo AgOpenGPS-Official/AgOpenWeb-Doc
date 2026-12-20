@@ -29,10 +29,30 @@ the receiver off.
 - **Connect J3 pin 1 too.** Without it the HAT reads the battery as flat and
   cuts the power about 10 seconds after the key goes off, before the Pi has
   finished shutting down.
-- The Pi's J2 header must be fitted for the key to work: see
-  [Key power](/hardware/boards/pi-hat/key-power/).
 - If the battery falls below 11.5 V with the key off and the Pi has not shut
   down, the HAT turns it off to save the battery.
+
+### The J2 header
+
+Three of the signals the key needs are not on the 40-pin header. They go
+through the Pi's **J2**, a 1 × 3 header that has to be fitted to the Pi first
+(how: [Key power](/hardware/boards/pi-hat/key-power/)).
+
+| J2 pin | Signal      | What the HAT does with it                                                                          |
+| ------ | ----------- | -------------------------------------------------------------------------------------------------- |
+| 1      | `GLOBAL_EN` | keeps the Pi off while the key is off, and starts it when the key goes on                          |
+| 2      | GND         | ground                                                                                             |
+| 3      | `RUN`       | sees that the Pi is running, so it keeps the HAT on until the Pi has shut down; restarts a hung Pi |
+
+**Without J2 the key does not work.** The Pi starts as soon as it has power,
+does not start again after a shutdown, and the HAT turns the receiver and CAN
+off a second or two after the key goes off, while the Pi is still running.
+
+:::note[The first HATs]
+The first boards, from October 2026, see that the Pi is running from the 40-pin
+header's 3.3 V (pin 1), not from J2 pin 3. On those, J2 is still needed to
+start the Pi and to restart it if it hangs.
+:::
 
 **Only one switched 12 V wire?** Connect the converter, J3 pin 1 and J3 pin 21
 all to it. The Pi then starts with the key but loses power at once when the key

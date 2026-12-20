@@ -14,7 +14,7 @@ It does that through three pins that are not on the 40-pin header: the Pi's
 | ------ | ----------- | --------------------------------------------------------------------------------------------------------------------- |
 | 1      | `GLOBAL_EN` | holds it low to keep the Pi off while the key is off; releases it, or pulses it, to start the Pi when the key goes on |
 | 2      | GND         | ground                                                                                                                |
-| 3      | `RUN`       | pulls it low to restart the Pi if its software hangs (the watchdog)                                                   |
+| 3      | `RUN`       | high while the Pi runs: the HAT stays on until it falls; pulls it low to restart the Pi if its software hangs         |
 
 Without J2 connected, the Pi starts as soon as it has power, key or not. Once
 it has shut down it does not start again until its power is cut, and the
@@ -46,9 +46,9 @@ about 3.3 V to ground.
 
 ## 2. Set the Pi to power off when it shuts down
 
-As it comes, the Pi keeps its 3.3 V on after it shuts down. The HAT waits for
-that 3.3 V to go before it turns the receiver and CAN off, so they would stay
-on. Two settings in the Pi's boot EEPROM change that.
+As it comes, the Pi stays powered after it shuts down, with `RUN` high. The
+HAT waits for `RUN` to fall before it turns the receiver and CAN off, so they
+would stay on. Two settings in the Pi's boot EEPROM change that.
 
 On the Pi, over SSH:
 
@@ -84,13 +84,13 @@ With the software installed (see [Software](/hardware/boards/pi-hat/software/)),
 J3 wired (see [Wiring](/hardware/boards/pi-hat/wiring/)) and constant 12 V
 connected:
 
-| Do this                                  | It should                                                                                                                           |
-| ---------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Connect the battery with the key **off** | stay off                                                                                                                            |
-| Turn the key **on**                      | start                                                                                                                               |
-| Turn the key **off**                     | shut down after 3 seconds; a few seconds after that the HAT's LEDs and the receiver go off, and the 40-pin header's pin 1 reads 0 V |
-| Turn the key **on** again                | start again                                                                                                                         |
-| With the key on, run `sudo poweroff`     | shut down, then start again about 2 seconds later: with the key on, the key decides                                                 |
+| Do this                                  | It should                                                                                                                  |
+| ---------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Connect the battery with the key **off** | stay off                                                                                                                   |
+| Turn the key **on**                      | start                                                                                                                      |
+| Turn the key **off**                     | shut down after 3 seconds; a few seconds after that the HAT's LEDs and the receiver go off, and J2 pin 3 (`RUN`) reads 0 V |
+| Turn the key **on** again                | start again                                                                                                                |
+| With the key on, run `sudo poweroff`     | shut down, then start again about 2 seconds later: with the key on, the key decides                                        |
 
 If the Pi shuts down but the LEDs and the receiver stay on, the EEPROM settings
 are missing. If the key does not start it, check J3 pin 21 and the J2 header.
