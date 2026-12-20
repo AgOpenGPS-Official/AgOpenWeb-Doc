@@ -37,10 +37,10 @@ from the edge with the USB-C socket.
 The pins are in the same order on the Pi and the HAT, `GLOBAL_EN` at pin 1, so
 the header lines up by itself.
 
-:::note[A HAT made for the CM4 IO Board]
-A HAT of the CM4 IO Board layout has its J2 socket 3.5 mm away from the Pi's J2.
-Connect them with three short wires instead: Pi J2 pin 1 to HAT J2 pin 1, 2 to
-2, 3 to 3. To find pin 3 on the Pi, measure with the Pi running: `RUN` reads
+:::note[The first HATs]
+The first HATs, from October 2026, have their J2 socket where the CM4 IO Board
+has its pads, 3.5 mm away from the Pi's J2. Connect them with three short wires
+instead: Pi J2 pin 1 to HAT J2 pin 1, 2 to 2, 3 to 3. To find pin 3 on the Pi, measure with the Pi running: `RUN` reads
 about 3.3 V to ground.
 :::
 
@@ -73,8 +73,12 @@ sudo reboot
 `rpi-eeprom-config` with no options lists the settings.
 
 :::note[CM4 IO Board]
-The HAT plugs onto the IO board's **J1** pads instead (same three signals, same
-order). A CM4's EEPROM is written with `rpiboot` over the IO board's micro-USB
+The IO board has the same three signals, in the same order, on its **J1**
+pads, but 3.5 mm from where the HAT's J2 sits, so the socket does not plug on.
+Solder three short wires to the J1 pads, pad 1 to J2 pin 1, 2 to 2, 3 to 3, and
+at the HAT end to a 1 × 3 male header plugged into its J2 socket. The first
+HATs, from October 2026, have J2 over the J1 pads and plug straight on, with a
+1 × 3 header in J1. A CM4's EEPROM is written with `rpiboot` over the IO board's micro-USB
 port, with the boot jumper fitted, not from Linux.
 :::
 
