@@ -62,6 +62,35 @@ Wi-Fi hears every module twice. Turn its Wi-Fi off, or join a different network
 with it.
 :::
 
+### Common questions about Wi-Fi
+
+**It worked over Wi-Fi on the bench.** The delay comes and goes with what the
+other devices on the Wi-Fi are doing: a phone with its screen off is enough to
+make the router hold the modules' data back. On another day, the same router
+and tablet were only 0.3 seconds late. A setup that seems to work on the bench
+can fail in the field.
+
+**Can't the app buffer the data and smooth it out?** A buffer makes late data
+later. And half of it was dropped by the router, so there is nothing to
+buffer.
+
+**Can't the app drop the late data and use the rest?** All of it is late, by a
+different amount each time.
+
+**Can't a later version fix it?** No. A position that arrives 1.5 seconds late
+says where the tractor was 1.5 seconds ago. The current position has not
+arrived yet: it is still in the router. The delay happens in the network,
+before AgOpenWeb sees anything.
+
+**The screen works over Wi-Fi. Why not the modules?** The screen only shows.
+The computer that runs AgOpenWeb does the steering, 100 times a second, from
+the modules' data. A screen frame that comes late draws the tractor a moment
+late and steers nothing. The screen's link also resends what is lost, which
+the modules' link does not.
+
+**My board has Wi-Fi (an ESP32, for example).** A module that sends steering
+or position data over Wi-Fi has the same problem, whatever the board.
+
 ## Hardware
 
 AgOpenWeb uses the same boards, sensors and steering hardware as AgOpenGPS. See
