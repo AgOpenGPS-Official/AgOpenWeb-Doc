@@ -59,6 +59,5 @@ the profile.
 
 ## Where they are kept
 
-Profiles are files in the AgOpenWeb data folder, in `VehicleProfiles` and
-`ToolProfiles`. They are included when you copy the data folder to another
+Profiles are files in the AgOpenWeb data folder, in `Vehicles` and `Tools`. They are included when you copy the data folder to another
 device.

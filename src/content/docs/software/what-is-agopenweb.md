@@ -43,7 +43,7 @@ it, and you find those settings under **Network IO** on the left of the screen.
 
 Your hardware stays as it is. Your fields, vehicles, tools and NTRIP login can
 be copied across: see
-[Moving from AgOpenGPS](/software/moving-from-agopengps/). AgOpenGPS can stay
+[Coming from AgOpenGPS](/software/moving-from-agopengps/). AgOpenGPS can stay
 installed beside AgOpenWeb, though only one of them should be running at a
 time.
 
